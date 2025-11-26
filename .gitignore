@@ -1,0 +1,25 @@
+# Iteration 1: Proper gitignore
+*.swo
+*.swp
+.vscode/
+.idea/
+# IDE
+
+ENV/
+venv/
+.env
+*.so
+.Python
+*$py.class
+*.py[cod]
+__pycache__/
+# Python
+
+*_temp_*
+# Temporary files
+
+*.pem
+*.log
+*.key
+*.json
+
